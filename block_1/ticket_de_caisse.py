@@ -8,6 +8,6 @@ Remise=total*Remi/100
 payer=total-Remise
 
 print(f'total: {total:.2f}')
-print(f'Remise:{Remise:.2f}')
-print(f'payer:{payer:.2f}')
+print(f'Remise: {Remise:.2f}')
+print(f'payer: {payer:.2f}')
 
